@@ -1,7 +1,5 @@
 // Fichier : lib/core/providers/badges_provider.dart
 
-// --- AJOUTÉ ICI POUR RÉSOUDRE LE CONFLIT ---
-import 'package:flutter/material.dart' hide Badge;
 // --- FIN AJOUT ---
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:molkky_score/core/providers/history_provider.dart';

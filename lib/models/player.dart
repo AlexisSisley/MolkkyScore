@@ -1,7 +1,6 @@
 // Fichier : lib/models/player.dart
 
 import 'package:hive/hive.dart';
-import 'dart:convert'; // Pour jsonEncode/Decode
 
 part 'player.g.dart'; // Fichier qui sera généré
 

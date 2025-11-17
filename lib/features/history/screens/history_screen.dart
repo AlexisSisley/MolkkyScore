@@ -209,7 +209,7 @@ class _HistoryScreenState extends ConsumerState<HistoryScreen> {
   Widget _buildRankings(
     BuildContext context, GameResult result, List<Player> allPlayers
   ) {
-    final theme = Theme.of(context);
+    Theme.of(context);
 
     // Si c'est un jeu SOLO, on affiche les joueurs
     if (result.gameMode == GameMode.solo) {

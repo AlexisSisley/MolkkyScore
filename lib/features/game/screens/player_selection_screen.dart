@@ -71,7 +71,6 @@ class TeamsNotifier extends StateNotifier<List<TeamSelection>> {
 
   void removeTeam(String teamId) {
     // Garde l'état avant suppression
-    final oldState = state;
     state = state.where((team) => team.id != teamId).toList();
 
     // Vérifie si l'équipe supprimée était celle sélectionnée

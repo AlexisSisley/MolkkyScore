@@ -5,7 +5,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:molkky_score/models/active_game_state.dart';
 import 'package:molkky_score/models/game_player_state.dart';
-import 'package:molkky_score/models/player.dart';
 import 'package:molkky_score/models/settings.dart'; // Importé
 import 'package:molkky_score/core/providers/settings_provider.dart';
 import 'package:molkky_score/core/providers/player_provider.dart';

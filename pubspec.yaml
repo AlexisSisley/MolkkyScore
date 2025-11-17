@@ -10,10 +10,7 @@ dependencies:
   flutter:
     sdk: flutter
   fl_chart: ^0.68.0
-  
-  # --- CORRECTION FINALE ---
-  # Le file_picker V8 (moderne) est correct
-  file_picker: ^8.0.6 
+  file_picker: ^10.3.2
   
   # Nécessaire pour l'initialisation de la localisation (intl)
   flutter_localizations:
@@ -41,8 +38,6 @@ dependencies:
   # Sélection d'images
   image_picker: ^1.0.7
 
-  # --- CORRECTION FINALE ---
-  # On revient à votre V11 d'origine, qui est la bonne pour V2
   image_cropper: ^11.0.0
   
   collection: ^1.18.0
