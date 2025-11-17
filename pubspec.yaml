@@ -1,0 +1,75 @@
+name: molkky_score
+description: A new Flutter project for Mölkky scoring.
+publish_to: 'none' 
+version: 1.2.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  fl_chart: ^0.68.0
+  
+  # --- CORRECTION FINALE ---
+  # Le file_picker V8 (moderne) est correct
+  file_picker: ^8.0.6 
+  
+  # Nécessaire pour l'initialisation de la localisation (intl)
+  flutter_localizations:
+    sdk: flutter
+
+  # Gestion d'état
+  flutter_riverpod: ^2.5.1
+
+  # Polices de caractères
+  google_fonts: ^6.2.1
+
+  # Icônes
+  cupertino_icons: ^1.0.6
+
+  # Pour lire la version de l'app
+  package_info_plus: ^9.0.0
+
+  # Pour la persistance des paramètres
+  shared_preferences: ^2.2.3
+  
+  # Base de données
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Sélection d'images
+  image_picker: ^1.0.7
+
+  # --- CORRECTION FINALE ---
+  # On revient à votre V11 d'origine, qui est la bonne pour V2
+  image_cropper: ^11.0.0
+  
+  collection: ^1.18.0
+  # --- FIN ---
+
+  # Gestion des chemins de fichiers
+  path_provider: ^2.1.3
+  path: ^1.9.0 
+
+  # Pour les IDs uniques
+  uuid: ^4.4.0
+  
+  # Pour le partage
+  share_plus: ^12.0.0
+  wakelock_plus: ^1.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+  # Générateurs de code pour Hive
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.9
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
